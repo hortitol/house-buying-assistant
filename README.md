@@ -17,7 +17,7 @@ Both implementations share the same underlying search approach, distinguishing b
 
 ## Authors
 
-- **Uriel Gil Palma**
+- [**Uriel Gil Palma**](https://github.com/urielopp)
 - **Hugo Ortí Toledo**
 
 ## Repository Structure
